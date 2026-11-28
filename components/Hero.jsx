@@ -26,7 +26,7 @@ export default function Hero() {
           className="animate-fade-up max-w-3xl font-display text-5xl font-bold uppercase leading-[1.05] sm:text-7xl lg:text-8xl"
           style={{ "--delay": "150ms" }}
         >
-          Discover The <span className="text-accent">Wild Side</span>
+          Discover The <span className="text-accent">Wild Side 28-11</span>
         </h1>
         <p
           className="animate-fade-up mt-6 max-w-xl text-lg text-muted sm:text-xl"
